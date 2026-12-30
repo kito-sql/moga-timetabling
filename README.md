@@ -12,6 +12,7 @@ Ce projet génère des emplois du temps universitaires avec l'algorithme génét
 - [Choisir une version](#choisir-une-version)
 - [Résultats](#résultats)
 - [Fonctionnement](#fonctionnement)
+- [Tests](#tests)
 - [Structure du dépôt](#structure-du-dépôt)
 - [Documentation](#documentation)
 
@@ -84,6 +85,13 @@ $$\min_{X} \; [f_1(X), \; f_2(X), \; f_3(X)]$$
 - **Dominance contrainte :** une solution sans conflit domine toujours une solution avec conflits.
 - **Mutation dirigée :** une séance en conflit a 50 % de chances de muter, contre 5 % pour les autres.
 - **Horaires variables :** 4 créneaux de 1 h 30 les lundi, mardi, jeudi et vendredi ; 3 créneaux les mercredi et samedi.
+
+## Tests
+
+```bash
+cd simple-terminal-version
+python test_terminal.py
+```
 
 ## Structure du dépôt
 
